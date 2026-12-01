@@ -22,4 +22,13 @@ RE to me seems like something that is very useful in theory, but probably not im
 Side note: One cool thing I ran into for solving the difficulty of user participation in RE is gamification. Aka, make the RE process like a game for the user. Read more [here](https://research.ebsco.com/c/w2m2q6/search/details/ps2drplxdn?ctx=o_EKscFp9fTxo6u8oB3v8&db=cph%2Ciih&limiters=RV%3AY&pos=4&q=requirements+elicitation&searchMode=boolean)
 
 ## My experiment 
-I decided to try out some of these methods for 
+I decided to try out some of these methods for a project I am doing at work. It is a website to help our team identify and fix problems when we send content items(movies, shows, episodes, etc) to our partners. My method included observation and a questionnaire
+
+### Experiment process
+1. I explained the purpose of the website (similar to the explanation above)
+2. I let the user click around on the website, observing what they found easily, what confused them, or what they didn't notice
+3. I asked them to fill out this [questionnare](https://docs.google.com/forms/d/e/1FAIpQLSfQbTdpbqWh5ohGFAvHZbcjQHLqcvyUZzS4AZ6vP_mvX_kv8A/viewform?usp=dialog)
+4. I analyzed both my observations and their responses
+5. 
+### What I found
+It was easy to see why RE can be difficult. I think observing was much more helpful than the questionnaire. None of the people I observed put that there was anything confusing or that they thought could be improved, despite the fact that I watched them be confused, use things wrong, and say out loud to me things they wished would be different. This could be because people don't usually want to put in-depth explanations into their responses, or be because they didn't want to hurt my feelings, or because they really didn't know/realize. 
