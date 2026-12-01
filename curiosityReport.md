@@ -33,6 +33,7 @@ I decided to try out some of these methods for a project I am doing at work. It 
 
 ### What I found
 It was easy to see why RE can be difficult. I think observing was much more helpful than the questionnaire. None of the people I observed put that there was anything confusing or that they thought could be improved, despite the fact that I watched them be confused, use things wrong, and say out loud to me things they wished would be different. This could be because people don't usually want to put in-depth explanations into their responses, or be because they didn't want to hurt my feelings, or because they really didn't know/realize. 
+
 A few of my observations: 
 - They did not realize you could search content by id (although I hadn't realized you could search content by name, since I hadn't built that feature)
 - It took more effort than necessary for them to deselect each feed to see results for only one
