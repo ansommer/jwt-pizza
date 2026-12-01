@@ -23,6 +23,7 @@ Side note: One cool thing I ran into for solving the difficulty of user particip
 
 ## My experiment 
 I decided to try out some of these methods for a project I am doing at work. It is a website to help our team identify and fix problems when we send content items(movies, shows, episodes, etc) to our partners. My method included observation and a questionnaire
+![Feed Website](curiosity_image.png)
 
 ### Experiment process
 1. I explained the purpose of the website (similar to the explanation above)
