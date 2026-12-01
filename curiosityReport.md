@@ -1,7 +1,7 @@
 # Curiosity Report: Requirements Elicitation
 
 ## Why was I curious about Requirements Elicitation
-Back when we were talking about QA, I was curious about how you could actually know how 'quality' should be defined. How do you actually know what users need? I care about this a lot because I have a lot of people in my life whose needs are frequently overlooked or misunderstood. My sister-in-law is deaf, I have ADHD, my best fiend has Celiac. I know how difficult it is to live in systems that aren't designed for you. So how do we know what users need, and how do we account for the diverse needs of users.
+Back when we were talking about QA, I was curious about how you could actually know how 'quality' should be defined. How do you actually know what users need? I've had many times where I've thought 'ugh I wish they would ask me how to improve this because this feature bugs me every time and it would be so easy to fix!' I also care about this a lot because I have a lot of people in my life whose needs are frequently overlooked or misunderstood. My sister-in-law is deaf, I have ADHD, my best fiend has Celiac. I know how difficult it is to live in systems that aren't designed for you. So how do we know what users need, and how do we account for the diverse needs of users.
 
 ## How I researched
 I started my just googling how to identify the needs of users, which is how I ran into the term 'requirements elicitation.' Requirements elicitation (RE) is actually a broader category than just 'what are users needs?' It actually is *put a definition here* however, user needs should be a large part of it.
@@ -12,7 +12,7 @@ I also talked to my coworkers to ask them if they knew what we do at BYUB to kno
 ### Requirements Elicitation Methods
 There are many RE techniques, but these are some of the more common ones I found. For more in depth information check out these resources. [University of Notre Dame](https://sites.nd.edu/businessanalysis/?page_id=321) [16 Good Practices for RE](https://medium.com/analysts-corner/16-good-practices-for-requirements-elicitation-9a805c663c84?sk=b60b4305d4f04fc38061c2584d6e0aa8)
 - **Surveys/Questionnaires**: This is a very common technique since it's fairly easy for both the developers and the users. It is a list of qualitative or quantitative questions for the user to evaluate the product.
-- **Analytics/Observation**: This can be you directly observing someone using the website, or there are even tools that record users' interactions and predicts needs based on their clicks or with eye tracking.
+- **Analytics/Observation**: This can be you directly observing someone using the website, or there are even tools like [this one](https://dl.acm.org/doi/10.1145/3318236.3318251) that record users' interactions and predicts needs based on their clicks or with eye tracking.
 - **Interviews**: This is an in person, usually one-on-one meeting to talk about specific requirements. This is a good way to get in-depth answers but you would need to interview lots of people to get enough perspectives.
 - **Focus Groups**: This is where you can create groups of specific users to have a discussion about the needs. It can be very useful but is more time consuming for everyone.
 
@@ -29,6 +29,8 @@ I decided to try out some of these methods for a project I am doing at work. It 
 2. I let the user click around on the website, observing what they found easily, what confused them, or what they didn't notice
 3. I asked them to fill out this [questionnare](https://docs.google.com/forms/d/e/1FAIpQLSfQbTdpbqWh5ohGFAvHZbcjQHLqcvyUZzS4AZ6vP_mvX_kv8A/viewform?usp=dialog)
 4. I analyzed both my observations and their responses
-5. 
+
 ### What I found
 It was easy to see why RE can be difficult. I think observing was much more helpful than the questionnaire. None of the people I observed put that there was anything confusing or that they thought could be improved, despite the fact that I watched them be confused, use things wrong, and say out loud to me things they wished would be different. This could be because people don't usually want to put in-depth explanations into their responses, or be because they didn't want to hurt my feelings, or because they really didn't know/realize. 
+
+Overall, I think requirements elicitation is important, even if it is difficult to implement in a useful way. It was really cool to see some of the innovative techniques people are making to improve this, especially with LLMs and AI (although that makes me concerned about privacy, but that's a rabbit hole for another day).
