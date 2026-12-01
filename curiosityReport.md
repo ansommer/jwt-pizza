@@ -27,7 +27,7 @@ I decided to try out some of these methods for a project I am doing at work. It 
 
 ### Experiment process
 1. I explained the purpose of the website (similar to the explanation above)
-2. I let the user click around on the website, observing what they found easily, what confused them, or what they didn't notice
+2. I let the user click around on the website, observing what they found easily, what confused them, or what they didn't notice. I allowed them to ask questions, but mainly asked them to just try to see if they could figure things out themselves.
 3. I asked them to fill out this [questionnare](https://docs.google.com/forms/d/e/1FAIpQLSfQbTdpbqWh5ohGFAvHZbcjQHLqcvyUZzS4AZ6vP_mvX_kv8A/viewform?usp=dialog)
 4. I analyzed both my observations and their responses
 
