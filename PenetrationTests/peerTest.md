@@ -3,7 +3,7 @@
 | Date | December 7th, 2026 |
 | Target | pizza.ansommer.click |
 | Classification | Identification and Authentication Failures |
-| Description | Burpsuite brute force attack |
+| Description | Burpsuite brute force attack. Empty password was able to log in |
 | Images | ![Brute force attack](bruteForce.jpg) |
 | Corrections | Reject empty passwords |
 
@@ -11,10 +11,10 @@
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.ansommer.click |
-| Classification |  |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Classification | Injection |
+| Description | SQL Injection into update user input. Successfully changed the SQL query but did not successfully execute multiple queries |
+| Images | ![SQL injection](SqlInjection.jpg) |
+| Corrections | User parameterized queries |
 
 | Self Attack 3 |  |
 | --- | --- |
