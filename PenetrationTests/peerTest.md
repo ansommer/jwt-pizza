@@ -21,7 +21,7 @@
 | Date | December 7th, 2026 |
 | Target | pizza.ansommer.click |
 | Classification | Mishandled Exceptions |
-| Description | Logged in with incorrect information. Able to see stack field and internal source paths |
+| Description | Logged in with incorrect information. Able to see stack field and internal source |
 | Images | ![Mishandled exception](Exception.jpg) |
 | Corrections | Only send sensitive error info to the server logs |
 
@@ -29,10 +29,10 @@
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.ansommer.click |
-| Classification |  |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Classification | Security Misconfiguration |
+| Description | Logged into admin with password 'admin'. Could have deleted users, franchises, etc. |
+| Images | ![Admin](Admin.jpg) |
+| Corrections | Don't seed the database with the admin password as 'admin' / don't have the admin password be 'admin' |
 
 | Self Attack 5 |  |
 | --- | --- |
