@@ -20,10 +20,10 @@
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.ansommer.click |
-| Classification |  |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Classification | Mishandled Exceptions |
+| Description | Logged in with incorrect information. Able to see stack field and internal source paths |
+| Images | ![Mishandled exception](Exception.jpg) |
+| Corrections | Only send sensitive error info to the server logs |
 
 | Self Attack 4 |  |
 | --- | --- |
