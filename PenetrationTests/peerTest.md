@@ -2,16 +2,16 @@
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.ansommer.click |
-| Classification |  |
-| Description |  |
+| Classification | Identification and Authentication Failures |
+| Description | Burpsuite brute force attack |
 | Images | ![Brute force attack](bruteForce.jpg) |
-| Corrections |  |
+| Corrections | Reject empty passwords |
 
 | Self Attack 2 |  |
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.ansommer.click |
-| Classification | Identification and Authentication Failures |
+| Classification |  |
 | Description |  |
 | Images |  |
 | Corrections |  |
