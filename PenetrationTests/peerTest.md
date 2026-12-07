@@ -30,7 +30,7 @@
 | Date | December 7th, 2026 |
 | Target | pizza.ansommer.click |
 | Classification | Security Misconfiguration |
-| Description | Logged into admin with password 'admin'. Could have deleted users, franchises, etc. |
+| Description | Logged into admin with password 'admin'. Could have deleted users, franchises, changed the admin password, etc. |
 | Images | ![Admin](Admin.jpg) |
 | Corrections | Don't seed the database with the admin password as 'admin' / don't have the admin password be 'admin' |
 
@@ -38,10 +38,10 @@
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.ansommer.click |
-| Classification |  |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Classification | Broken Access Control |
+| Description | Able to modify the price of a pizza and order it fo 0 bitcoin |
+| Images | ![Free pizza](PriceAlteration.jpg) |
+| Corrections | Look up the price from the menu so changing the request can't change it |
 
 -------------------------------------------------------------------
 
