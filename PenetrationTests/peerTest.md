@@ -74,11 +74,11 @@
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.byucanadian.click |
-| Classification |  |
+| Classification | Security Misconfiguration/Identification and Authentication Failures |
 | Severity | 0 |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Description | Tried brute force attack to figure out admin email or accepted passwords. Unsuccessful |
+| Images | ![Failed brute force](bruteForceAttack.jpg) ![Failed brute forcec 2](noBlankPassword.jpg) |
+| Corrections | NA |
 
 | Peer Attack 4 |  |
 | --- | --- |
