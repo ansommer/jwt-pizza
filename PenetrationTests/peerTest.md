@@ -56,16 +56,16 @@
 | Target | pizza.byucanadian.click |
 | Classification | Broken Access Control |
 | Severity | 0 |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Description | Tried to access admin/dashboard routes through url. Unsuccessful |
+| Images | ![Admin route](noRouteWithoutAuthorization.jpg) ![Franchise route](noFranchiseDashboardWithoutAuthorization.jpg)|
+| Corrections | NA |
 
 | Peer Attack 2 |  |
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.byucanadian.click |
 | Classification |  |
-| Severity |  |
+| Severity | 0 |
 | Description |  |
 | Images |  |
 | Corrections |  |
@@ -75,7 +75,7 @@
 | Date | December 7th, 2026 |
 | Target | pizza.byucanadian.click |
 | Classification |  |
-| Severity |  |
+| Severity | 0 |
 | Description |  |
 | Images |  |
 | Corrections |  |
@@ -85,7 +85,7 @@
 | Date | December 7th, 2026 |
 | Target | pizza.byucanadian.click |
 | Classification |  |
-| Severity |  |
+| Severity | 0 |
 | Description |  |
 | Images |  |
 | Corrections |  |
@@ -95,7 +95,7 @@
 | Date | December 7th, 2026 |
 | Target | pizza.byucanadian.click |
 | Classification |  |
-| Severity |  |
+| Severity | 3 |
 | Description |  |
 | Images |  |
 | Corrections |  |
