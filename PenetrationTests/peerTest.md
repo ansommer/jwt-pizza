@@ -44,7 +44,7 @@
 | Target | pizza.ansommer.click |
 | Classification | Broken Access Control |
 | Severity | 3 |
-| Description | Able to modify the price of a pizza and order it fo 0 bitcoin |
+| Description | Able to modify the price of a pizza and order it for 0 bitcoin |
 | Images | ![Free pizza](PriceAlteration.jpg) |
 | Corrections | Look up the price from the menu so changing the request can't change it |
 
@@ -84,18 +84,18 @@
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.byucanadian.click |
-| Classification |  |
+| Classification | Broken Access Control |
 | Severity | 0 |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Description | Tried to modify the request to change the pizza price to 0. Unsuccessful |
+| Images | ![Failed free pizza](noFreePizza) |
+| Corrections | NA |
 
 | Peer Attack 5 |  |
 | --- | --- |
 | Date | December 7th, 2026 |
 | Target | pizza.byucanadian.click |
-| Classification |  |
-| Severity | 3 |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Classification | Software and Data Integrity Failure |
+| Severity | 2 |
+| Description | Able to find jwt-pizza-service repository and see code history, dependencies, pipelines, etc |
+| Images | !(github account)[githubAccount.jpg] |
+| Corrections | Make the repository private or limit access |
